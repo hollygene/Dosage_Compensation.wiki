@@ -28,6 +28,7 @@ _**Individual gene analysis**_
 **raw count data:** HTseq 
 
 **differential expression analysis:** DESeq2 default parameters, FDR of 0.1
+`https://github.com/hollygene/Dosage_Compensation/blob/master/R/scripts/R_scripts/DESeq2.Rmd`
 
 **Annotations:** TxDb S cerevisiae database (CARLSON M 2015)
 

@@ -15,20 +15,20 @@ RNA samples were **aligned:* *Tophat v. 2.1.1 with -i 10 -I 10000 (TRAPNELL et a
 **read counts:** HTseq v. 0.6.1pl (Python v. 2.7.8) (ANDERS et al. 2015) 
 
 **convert** .sam files into .bam files and **sort** the resulting .bam files:  Samtools (version 1.3.1) (LI et al. 2009) 
-Scripts can be found at `https://github.com/hollygene/Dosage_Compensation/blob/master/assembly_script.sh` 
+Scripts can be found at https://github.com/hollygene/Dosage_Compensation/blob/master/assembly_script.sh 
 edgeR (ROBINSON et al. 2010) was used to calculate counts per million, then filtered based on high variance 
 
 **FPKM:** Cuffnorm (TRAPNELL et al. 2012) 
-A homebrew bash script was used to join the FPKM values for each line with the gene attributes file, turn the file into a .csv, remove mitochondrial sequences, and change the chromosome names from Roman numerals to numbers (script can be found at `https://github.com/hollygene/Dosage_Compensation/blob/master/DC_workflow_April2017.sh`)
+A homebrew bash script was used to join the FPKM values for each line with the gene attributes file, turn the file into a .csv, remove mitochondrial sequences, and change the chromosome names from Roman numerals to numbers (script can be found at https://github.com/hollygene/Dosage_Compensation/blob/master/DC_workflow_April2017.sh)
 
-R scripts are located at `https://github.com/hollygene/Dosage_Compensation/blob/master/DC_workflow_old_MA.Rmd` and `https://github.com/hollygene/Dosage_Compensation/blob/master/DC_workflow.Rmd`
+R scripts are located at https://github.com/hollygene/Dosage_Compensation/blob/master/DC_workflow_old_MA.Rmd and https://github.com/hollygene/Dosage_Compensation/blob/master/DC_workflow.Rmd
   
 _**Individual gene analysis**_
 
 **raw count data:** HTseq 
 
 **differential expression analysis:** DESeq2 default parameters, FDR of 0.1
-`https://github.com/hollygene/Dosage_Compensation/blob/master/R/scripts/R_scripts/DESeq2.Rmd`
+https://github.com/hollygene/Dosage_Compensation/blob/master/R/scripts/R_scripts/DESeq2.Rmd
 
 **Annotations:** TxDb S cerevisiae database (CARLSON M 2015)
 
